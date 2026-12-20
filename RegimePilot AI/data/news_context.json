@@ -1,0 +1,116 @@
+{
+  "disclaimer": "Simulated macro & earnings headlines crafted for historical replay demo context (not live news feeds).",
+  "scenarios": {
+    "trending_day": {
+      "label": "Trending Breakout Day",
+      "trade_date": "2026-11-06",
+      "instrument": "NIFTY 50",
+      "expected_regime": "Breakout / Momentum",
+      "preferred_playbook": "Momentum Breakout",
+      "events": [
+        {
+          "timestamp": "2026-11-06 09:20:00",
+          "source": "Simulated Macro Desk",
+          "category": "Macro",
+          "sentiment": "bullish",
+          "headline": "FII provisional cash inflows turn positive for third straight session; GIFT Nifty cues gap-free strength."
+        },
+        {
+          "timestamp": "2026-11-06 10:15:00",
+          "source": "Simulated Earnings Wire",
+          "category": "Earnings",
+          "sentiment": "bullish",
+          "headline": "Heavyweight private banks and IT majors report stronger-than-expected Q2 margin expansion, lifting index breadth."
+        },
+        {
+          "timestamp": "2026-11-06 11:45:00",
+          "source": "Simulated Rates Brief",
+          "category": "Macro",
+          "sentiment": "bullish",
+          "headline": "Cooling crude prices and steady USD/INR ease imported-inflation pressure ahead of afternoon European open."
+        },
+        {
+          "timestamp": "2026-11-06 13:30:00",
+          "source": "Simulated Flow Monitor",
+          "category": "Flow",
+          "sentiment": "bullish",
+          "headline": "Sustained call-writing unwind drives short covering above 24,800 with broad advance-decline ratio above 3:1."
+        }
+      ]
+    },
+    "choppy_day": {
+      "label": "High-Vol Chop Day",
+      "trade_date": "2026-10-22",
+      "instrument": "NIFTY 50",
+      "expected_regime": "High-Vol Chop",
+      "preferred_playbook": "Stay-in-Cash",
+      "events": [
+        {
+          "timestamp": "2026-10-22 09:20:00",
+          "source": "Simulated Macro Desk",
+          "category": "Macro",
+          "sentiment": "neutral",
+          "headline": "Mixed Asian session and conflicting US yield signals leave domestic indices directionless at the open."
+        },
+        {
+          "timestamp": "2026-10-22 10:30:00",
+          "source": "Simulated Earnings Wire",
+          "category": "Earnings",
+          "sentiment": "mixed",
+          "headline": "Divergent Q2 earnings: auto beats estimates while FMCG flags soft urban volume commentary."
+        },
+        {
+          "timestamp": "2026-10-22 12:10:00",
+          "source": "Simulated Policy Brief",
+          "category": "Macro",
+          "sentiment": "uncertain",
+          "headline": "Traders stay range-bound ahead of RBI commentary and weekly derivatives positioning; intraday whipsaws rise."
+        },
+        {
+          "timestamp": "2026-10-22 14:00:00",
+          "source": "Simulated Volatility Desk",
+          "category": "Volatility",
+          "sentiment": "caution",
+          "headline": "Repeated failed breakouts trap both intraday longs and shorts near opening level; realized vol stays elevated."
+        }
+      ]
+    },
+    "selloff_day": {
+      "label": "Selloff / Risk-Off Day",
+      "trade_date": "2026-11-23",
+      "instrument": "NIFTY 50",
+      "expected_regime": "Selloff / Risk-Off",
+      "preferred_playbook": "Defensive Short / Hedge",
+      "events": [
+        {
+          "timestamp": "2026-11-23 09:20:00",
+          "source": "Simulated Macro Desk",
+          "category": "Macro",
+          "sentiment": "bearish",
+          "headline": "Global risk-off mood spreads after overnight spike in sovereign bond yields and weak equity futures."
+        },
+        {
+          "timestamp": "2026-11-23 10:25:00",
+          "source": "Simulated Flow Monitor",
+          "category": "Flow",
+          "sentiment": "bearish",
+          "headline": "Broad institutional profit-booking accelerates across high-beta financials, metals, and midcaps."
+        },
+        {
+          "timestamp": "2026-11-23 12:00:00",
+          "source": "Simulated FX Brief",
+          "category": "Macro",
+          "sentiment": "bearish",
+          "headline": "Stronger US dollar index pressures emerging-market currencies; intraday bounces meet aggressive selling."
+        },
+        {
+          "timestamp": "2026-11-23 13:45:00",
+          "source": "Simulated Volatility Desk",
+          "category": "Volatility",
+          "sentiment": "bearish",
+          "headline": "Index breaks key intraday support levels as defensive hedging demand lifts downside protection premia."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,50 @@
+[
+  {
+    "bot_id": "bot-aeab4a",
+    "name": "Conservative BTC Momentum Breakout",
+    "description": "A conservative momentum breakout bot for BTC-USD with strict risk management.",
+    "enabled": false,
+    "autonomy_mode": "ALWAYS_ASK",
+    "allowed_regimes": [
+      "Low-Vol Trend",
+      "Breakout / Momentum"
+    ],
+    "playbook": "Momentum Breakout",
+    "preferred_side": "AUTO",
+    "default_lots": 1,
+    "max_risk_pct": 1.0,
+    "min_rr_ratio": 1.6,
+    "min_confidence": 0.6,
+    "sl_atr_multiple": 1.5,
+    "tp_atr_multiple": 2.5,
+    "auto_pause_on_chop": true,
+    "cooldown_bars": 10,
+    "last_signal_bar": -999,
+    "paused_reason": "Auto-paused on BTC-USD High-Vol Chop (07:02)",
+    "created_by": "GEMINI_DRAFT"
+  },
+  {
+    "bot_id": "bot-7425c0",
+    "name": "BTC Trailing Profit Bot",
+    "description": "Conservative trailing stop bot securing gains dynamically.",
+    "enabled": true,
+    "autonomy_mode": "ALWAYS_ASK",
+    "allowed_regimes": [
+      "Low-Vol Trend",
+      "Breakout / Momentum"
+    ],
+    "playbook": "Momentum Breakout",
+    "preferred_side": "BUY",
+    "default_lots": 1,
+    "max_risk_pct": 1.0,
+    "min_rr_ratio": 1.5,
+    "min_confidence": 0.6,
+    "sl_atr_multiple": 1.5,
+    "tp_atr_multiple": 2.5,
+    "auto_pause_on_chop": true,
+    "cooldown_bars": 10,
+    "last_signal_bar": -999,
+    "paused_reason": null,
+    "created_by": "GEMINI_DRAFT"
+  }
+]
